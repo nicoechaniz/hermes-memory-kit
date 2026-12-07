@@ -1,5 +1,7 @@
-> **Development has moved to [DaimonMemoryKit at AlterMundi](https://github.com/AlterMundi/daimon-memory-kit).**
-> Existing issues and PRs remain here as historical evidence; [continue work in the new repository](https://github.com/AlterMundi/daimon-memory-kit/issues/1).
+> **This repository is archived. It is superseded by [DaimonMemoryKit at AlterMundi](https://github.com/AlterMundi/daimon-memory-kit).**
+> Every branch and tag published here, and every merged pull request, is contained in the new repository's history; releases are cut there from `main` tags.
+> The rename and its compatibility identifiers (`hmk`, `HMK_*`, `hmk_recall`, `hmk.*` schemas) are recorded in [docs/dmk-rename-status.md](https://github.com/AlterMundi/daimon-memory-kit/blob/main/docs/dmk-rename-status.md) and [docs/dmk-naming.md](https://github.com/AlterMundi/daimon-memory-kit/blob/main/docs/dmk-naming.md).
+> Issues and pull requests here stay readable as historical evidence; [continue work in the new repository](https://github.com/AlterMundi/daimon-memory-kit/issues/1).
 
 # Hermes Memory Kit
 
